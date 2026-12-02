@@ -3,8 +3,8 @@
 ## A fully functional telegram bot written in python with aiogram and schoolmospy libraries, helps you check schedule and homework right in telegram client.
 
 Libraries:
-  - [aiogram](`https://pypi.org/project/aiogram/`) - to work with telegram api
-  - [schoolmospy](`https://pypi.org/project/schoolmospy/`) - to work with school.mos.ru api.
+  - [`aiogram`](https://pypi.org/project/aiogram/) - to work with telegram api
+  - [`schoolmospy`](https://pypi.org/project/schoolmospy/) - to work with school.mos.ru api.
 
 Dependencies:
   ```python```
