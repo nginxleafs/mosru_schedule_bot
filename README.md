@@ -1,24 +1,32 @@
-# Telegram bot with access to school diary.
+<h1 align="center">School diary telegram bot</h1>
 
-## A fully functional telegram bot written in python with aiogram and schoolmospy libraries, helps you check schedule and homework right in telegram client.
+<p align="center">
+  <img src="https://img.shields.io/github/repo-size/nginxleafs/mosru_schedule_bot" alt="Repository size">
+  <img src="https://img.shields.io/github/license/nginxleafs/mosru_schedule_bot">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white" alt="aiogram">
+</p>
 
-Libraries:
-  - [`aiogram`](https://pypi.org/project/aiogram/) - to work with telegram api
-  - [`schoolmospy`](https://pypi.org/project/schoolmospy/) - to work with school.mos.ru api.
+<p align="center">
+  A fully functional telegram bot written in python with aiogram and schoolmospy libraries, helps you check schedule and homework right in telegram client.
+</p>
 
-Dependencies:
-  ```python```
+## Libraries
+  [`aiogram`](https://pypi.org/project/aiogram/) - working with telegram API
+  [`schoolmospy`](https://pypi.org/project/schoolmospy/) - working with school.mos.ru API
 
-How to install:
-  - 1 - clone repository via git: ```git clone https://github.com/nginxleafs/mosru_schedule_bot.git``` or download from website.
-  - 2 - open cloned repository: ```cd mosru_schedule_bot``` or extract it.
-  - 3 - specify required data in .env. IMPORTANT: this won't work without environment variables in .env.
-  - 3 - create virtual environment: ```python -m venv .venv```.
-  - 4 - activate venv:
-    - Windows: ```. .\.venv\Scripts\Activate.ps1```.
-    - Linux: ```. .venv/bin/activate```
-  - 5 - run: ```python src/main.py```.
 
-Other info:
-  - You can run the bot with Docker: ```docker build -t mosru_bot .``` and then run it ```docker run mosru_bot```.
-  - Since there's no official API for school.mos.ru, I used the schoolmospy library which was made by an enthusiast.
+## How to install
+  Install [`Python`](https://www.python.org/downloads/) and [`Just`](https://crates.io/crates/just), and then:
+  ```bash
+  git clone https://github.com/nginxleafs/mosru_schedule_bot.git 
+  cd mosru_schedule_bot
+  just run
+```
+  You can also run it in docker container:
+  ```bash
+  docker build -t mosru_schedule_bot
+  docker run mosru_schedule_bot
+```
+
+
