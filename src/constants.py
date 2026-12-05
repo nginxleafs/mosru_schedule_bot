@@ -8,7 +8,9 @@ load_dotenv()
 def required(key: str):
     value = os.getenv(key)
     if value is None:
-        raise ValueError(f"Environment variable {key} is required")
+        raise SystemExit(
+            f"Environment variable {key} should be set in .env.\nCheck .env.example to see all required variables."
+        )
     return value
 
 
